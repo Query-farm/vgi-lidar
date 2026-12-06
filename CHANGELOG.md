@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1 (2026-12-06)
+
+- Dependency updates:
+  - Bump the python group with 2 updates (#6)
+
 ## 0.3.0 (2026-11-25)
 
 - Speaks VGI protocol 3.4: require vgi-python `>=0.55.2,<0.56`; uv.lock re-locked. This release

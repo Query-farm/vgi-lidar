@@ -1068,7 +1068,7 @@ wheels = [
 
 [[package]]
 name = "vgi-lidar-worker"
-version = "0.3.0"
+version = "0.3.1"
 source = { editable = "." }
 dependencies = [
     { name = "laspy", extra = ["lazrs"] },
